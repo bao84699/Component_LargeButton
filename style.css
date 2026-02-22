@@ -1,0 +1,125 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: azure;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 95%;
+    max-width: 700px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+}
+
+.item {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    align-items: center;
+    color: rgb(6, 3, 58);
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.item button {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    width: 250px;
+    border-radius: 8px;
+    border: none;
+    background-color: #0077ff;
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+/* .item button:active {
+    transform: scale(0.9);
+} */
+.item button.b {
+ border-radius: 1px;
+}
+.item button.c {
+ border-radius: 50px;
+}
+.item button.d {
+ box-shadow:
+        0 0 0 4px rgba(255,255,255,0.9),
+        0 0 0 6px #0077ff;
+}
+.item button.e {
+ border-radius: 10px;
+}
+.item button.f {
+    border-radius: 10px;
+    box-shadow:
+        0 0 0 1px rgba(255,255,255,0.7),   
+        0 6px 14px rgba(59, 131, 246, 0.466);
+}
+.item button.g {
+    border-radius: 10px;
+    border: 10px solid transparent;
+    background: linear-gradient(90deg, #4f8ef7, #9b5de5) border-box;
+}
+.e .bi {
+    font-size: 20px;
+}
+.item button.h {
+    box-shadow: 0 0 0 4px #8cc1fe;
+}
+.wrap button.h {
+    width: 246px;
+    height: 52px;
+}
+
+.wrap {
+    padding: 4px;
+    background: linear-gradient(90deg, #639cff, #9b5de5) border-box;
+    border-radius: 10px;
+}
+
+.wrap button.k {
+    width: 246px;
+    height: 52px;
+    border-radius: 6px;
+    border: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #0077ff;
+    color: #eef2ff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button.ticket {
+    background-image: url(Group.svg);
+    width: 255px;
+    height: 56px;
+    background-size: cover;
+    background-color:transparent;
+    border-radius: 0;
+}
